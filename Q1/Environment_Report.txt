@@ -1,0 +1,39 @@
+:wq
+
+:q
+Environment Report
+
+1. Username and Groups
+Command : whoami
+Output : saud
+
+Command : groups
+Output : saud adm cdrom sudo dip plugdev users
+
+Observations : The whoami command displays the currently logged-in user. The groups command lists all the groups associated with the user account, which determine the user's access permissions.
+
+2. Current Shell
+Command : echo $SHELL
+Output : /bin/bash
+
+Observations : The echo $SHELL command displays the default shell currently being used.
+
+3. Current Working Directory
+Command : pwd
+Output : /mnt/d/Saud/BITS PILANI/Notes/Sem 2 Term 2/Command Line Interface/Assignment/SGA 1 - 2025EB01076/q1
+
+Observations : The pwd command displays the absolute path of the current working directory where the commands are being executed.
+
+4. List of files and directories
+Command : ls-la
+Output : total 0
+         drwxrwxrwx 1 root root 4096 Jul 2 03:04
+         drwxrwxrwx 1 root root 4096 Jul 2 03:12
+
+Observations : The ls -la command lists all files and directories, including hidden files, along with detailed information such as permissions, ownership, and file size.
+
+5. Network Connectivity Verification Result 
+Command : ping -c 4 google.com
+Output : (Shown in Screenshot)
+
+Observations : The ping command verifies network connectivity by sending packets to Google's server. Successful replies indicate that the internet connection is working correctly.

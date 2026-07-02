@@ -1,0 +1,14 @@
+1. mkdir
+The mkdir command created the workspace folders.The required project workspace was created successfully.
+
+2. ls -ld
+The default permissions allowed the owner full access while the group and others had read and execute permissions. 
+
+3. chmod 700
+After applying permission mode 700, only the owner has read, write, and execute permissions.
+
+4. umask
+The umask command displayed the default permission mask. It helps enforce security by restricting unnecessary permissions.
+
+5. Ownership
+Permission mode 700 ensures that only the owner can access the project workspace. Other users cannot read, modify, or execute files within the directory.

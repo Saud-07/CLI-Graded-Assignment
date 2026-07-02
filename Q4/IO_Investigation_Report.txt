@@ -1,0 +1,36 @@
+IO Investigation Report
+
+1. Open Files
+Command: lsof sample.txt
+
+Observation:
+The lsof command lists the files currently opened by running processes. It helps find out which process is accessing a particular file.
+
+2. File Descriptors
+Command: ls -l /proc/$$/fd
+
+Observation:
+The shell displayed its file descriptors. Descriptor 0 represents standard input, descriptor 1 represents standard output, and descriptor 2 represents standard error. These descriptors are used by Linux to manage file input and output.
+
+3. Output Redirection
+Commands: echo "This is redirected output." > output.txt
+          cat output.txt
+
+Observation:
+The > operator redirected the command output into a file instead of displaying it on the terminal. The file contents were verified using the cat command.
+
+4. Error Redirection
+Commands: ls filethatdoesnotexist 2> error.txt
+          cat error.txt
+
+Observation:
+The 2> operator redirected the error message into a separate file. This allows errors to be stored independently from normal output.
+
+5. Resource Limits
+Command: ulimit -a
+
+Observation:
+The ulimit command displayed the resource limits configured for the current shell, including limits for open files, memory usage, processes, and stack size.
+
+6. Linux File I/O Management
+Linux manages file input and output through file descriptors. Standard input (0), standard output (1), and standard error (2) allow programs to communicate with other files, devices, and the terminal.

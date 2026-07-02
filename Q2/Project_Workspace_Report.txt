@@ -1,0 +1,24 @@
+Project Workspace Report
+
+1. Directory Structure Created
+ProjectWorkspace
+   Documents
+   Reports
+
+2. File Permissions Before Modification
+Default permissions were assigned automatically by the system when the directory was created.
+
+3. File Permissions After Modification
+Permissions channged using chmod 700.
+Owner - Read, Write, Execute
+Group & Others - No permission.
+
+4. Ownership Details
+Owner: saud
+Group: saud
+
+5. Umask Value
+0022
+
+6. Explanation of How Permissions Protect Project Data
+Permission 700 ensures that only the owner can access the project workspace. Other users cannot read, modify, or execute files within the directory.
